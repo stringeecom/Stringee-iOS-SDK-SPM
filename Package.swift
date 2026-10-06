@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "Stringee",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -24,8 +24,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Stringee",
-            url: "https://github.com/stringeecom/Stringee-iOS-SDK-SPM/releases/download/2.1.0/Stringee.xcframework.zip",
-            checksum: "e2686d151db0a68e9e4ea1be350ec89dab09de59cf9a1e5646f45988f7dc0c7a"
+            url: "https://github.com/stringeecom/Stringee-iOS-SDK-SPM/releases/download/2.1.1/Stringee.xcframework.zip",
+            checksum: "34f495244f9750a152d01dccb13919c2789700e159ad79abaca6bee6a384e8a6"
         ),
         .target(
             name: "StringeeDependencyBridge",
