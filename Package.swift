@@ -24,8 +24,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Stringee",
-            url: "https://github.com/stringeecom/Stringee-iOS-SDK-SPM/releases/download/2.1.1/Stringee.xcframework.zip",
-            checksum: "34f495244f9750a152d01dccb13919c2789700e159ad79abaca6bee6a384e8a6"
+            url: "https://github.com/stringeecom/Stringee-iOS-SDK-SPM/releases/download/2.2.0/Stringee.xcframework.zip",
+            checksum: "cb5cde217632cd2653e610399520f15835fd1be41afe754e89d6bed752c8fcfa"
         ),
         .target(
             name: "StringeeDependencyBridge",
